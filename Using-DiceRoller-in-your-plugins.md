@@ -9,3 +9,16 @@ public void diceRoll(DiceRollEvent event) {
     }
 }
 ```
+
+Get a specific Dice:
+
+```
+Dice fiveSidedDice = DiceManager.getDice(5);
+```
+
+Get all Dice:
+```
+for(Dice dice : DiceManager.getAllLoadedDice() {
+    System.out.println(dice.getSides() + " Sided Dice!!!!);
+}
+```
