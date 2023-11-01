@@ -1,5 +1,6 @@
 Listen to Dice being rolled:
 
+```
 @EventHandler
     public void diceRoll(DiceRollEvent event) {
         // Modifier is never greater than 5
@@ -7,3 +8,4 @@ Listen to Dice being rolled:
             event.setModifier(5);
         }
     }
+```
